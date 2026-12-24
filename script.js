@@ -2,12 +2,10 @@
   "use strict";
 
   const API_BASE = "https://mental-health-score-osn4.onrender.com/";
-
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
   const resetBtn = document.getElementById("reset-btn");
   const errorRetryBtn = document.getElementById("error-retry-btn");
-
   const stateIdle = document.getElementById("state-idle");
   const stateLoading = document.getElementById("state-loading");
   const stateResult = document.getElementById("state-result");
